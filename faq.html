@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - ScrollTax</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #ffffff;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background-color: #1F4E4A;
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+        nav a:hover {
+            opacity: 0.8;
+        }
+        main {
+            padding: 3rem 0;
+        }
+        h1 {
+            color: #1F4E4A;
+            margin-bottom: 2rem;
+            font-size: 2.5rem;
+        }
+        .faq-item {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 1.5rem;
+        }
+        .faq-question {
+            color: #1F4E4A;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .faq-answer {
+            color: #555;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+        footer {
+            background-color: #f5f5f5;
+            padding: 2rem 0;
+            text-align: center;
+            margin-top: 4rem;
+        }
+        footer a {
+            color: #1F4E4A;
+            text-decoration: none;
+            margin: 0 1rem;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">ScrollTax</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="terms-of-service.html">Terms of Service</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Frequently Asked Questions</h1>
+
+        <div class="faq-item">
+            <div class="faq-question">What is ScrollTax?</div>
+            <div class="faq-answer">
+                ScrollTax is a mobile app that helps you become more aware of your social media usage by tracking how much time you spend scrolling and charging your savings account based on that time. The more you scroll, the more you're charged, creating a financial incentive to reduce your social media consumption.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">How does ScrollTax work?</div>
+            <div class="faq-answer">
+                After downloading the app, you'll create an account, connect your bank account through Plaid, and set your spending threshold. ScrollTax then tracks your usage of social media apps throughout the day. At the end of each day, charges are calculated based on your scrolling time and automatically transferred to your savings account.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Is my bank account information secure?</div>
+            <div class="faq-answer">
+                Yes, we use Plaid, a trusted financial technology company, to securely connect your bank account. We never store your bank credentials directly. Plaid uses bank-level encryption and security measures to protect your financial information. You can read more about Plaid's security practices on their website.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">How much does ScrollTax cost?</div>
+            <div class="faq-answer">
+                ScrollTax offers subscription plans through in-app purchases. In addition to the subscription fee, you'll be charged based on your actual social media usage. The charges are calculated daily and transferred to your savings account automatically.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Can I cancel my subscription?</div>
+            <div class="faq-answer">
+                Yes, you can cancel your subscription at any time through your Apple Account settings. Your subscription will remain active until the end of your current billing period, after which you'll lose access to the app.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Which social media apps does ScrollTax track?</div>
+            <div class="faq-answer">
+                ScrollTax tracks usage of popular social media apps including Instagram, TikTok, Twitter, Facebook, YouTube, Snapchat, and other major platforms. The app monitors screen time for these applications to calculate your daily charges.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Can I get a refund for usage-based charges?</div>
+            <div class="faq-answer">
+                Usage-based charges are non-refundable as they reflect your actual social media usage. However, subscription refunds can be processed through Apple's refund policy within their specified time limits.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">What happens if I don't have enough funds in my account?</div>
+            <div class="faq-answer">
+                If there are insufficient funds in your connected account, the charge may fail. We recommend maintaining sufficient funds to cover your expected charges. You can set spending thresholds and limits in the app to help manage this.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Is ScrollTax available on Android?</div>
+            <div class="faq-answer">
+                Currently, ScrollTax is only available for iOS devices. We may expand to Android in the future based on user demand.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">How can I contact support?</div>
+            <div class="faq-answer">
+                If you have questions or need support, please email us at <a href="mailto:contact.scrolltax@gmail.com">contact.scrolltax@gmail.com</a>. We aim to respond to all inquiries within 24-48 hours.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Can I delete my account?</div>
+            <div class="faq-answer">
+                Yes, you can delete your account at any time through the app settings. Please note that account deletion is permanent and all your data will be removed in accordance with our Privacy Policy.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Is my data private?</div>
+            <div class="faq-answer">
+                Yes, we take your privacy seriously. We only collect and use data necessary to provide our services. We do not sell your personal information to third parties. For more details, please read our <a href="privacy-policy.html">Privacy Policy</a>.
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ScrollTax. All rights reserved.</p>
+            <div style="margin-top: 1rem;">
+                <a href="index.html">Home</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-of-service.html">Terms of Service</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+
